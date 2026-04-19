@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatma Rabie | Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" data-i18n="hero_name">Fatma Rabie<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a>
+                <a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a>
+                <a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="theme-toggle lang-btn" aria-label="Toggle Language">
+                    <i class="fa-solid fa-globe"></i> <span id="lang-text" style="font-size: 0.9rem; font-weight: bold; margin-left: 5px;">AR</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h2 class="subtitle fade-up" data-i18n="hero_subtitle">Hello, I'm</h2>
+                    <h1 class="title fade-up delay-1" data-i18n="hero_name">Fatma Rabie</h1>
+                    <h3 class="role fade-up delay-2" data-i18n="hero_role">WordPress Developer | AI Tools User</h3>
+                    <p class="description fade-up delay-3" data-i18n="hero_desc">
+                        I help businesses build stunning, functional WordPress websites and unique digital experiences using modern tools.
+                    </p>
+                    <div class="hero-buttons fade-up delay-4">
+                        <a href="#projects" class="btn primary-btn" data-i18n="btn_view_work">View My Work</a>
+                        <a href="#contact" class="btn secondary-btn" data-i18n="btn_contact">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in delay-3">
+                    <div class="blob-shape">
+                        <img src="hero-image.jpg" alt="Fatma Rabie - Hero Image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section bg-secondary">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title" data-i18n="about_title">About Me</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text fade-up delay-1">
+                        <p data-i18n="about_p1">I am passionate about WordPress design and development, focusing on delivering practical digital solutions and building stunning web experiences.</p>
+                        <p data-i18n="about_p2">I have hands-on experience in UI/UX principles, modern web design, and using WordPress and AI tools to build efficient websites.</p>
+                        <p data-i18n="about_p3">I combine technical skills with strong communication abilities to deliver complete user-centered solutions.</p>
+                        <p data-i18n="about_p4">My goal is to work remotely or as a freelancer in WordPress design and web development.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title" data-i18n="skills_title">My Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Technical Skills -->
+                    <div class="skills-card fade-up delay-1">
+                        <h3><i class="fa-solid fa-code"></i> <span data-i18n="tech_skills">Technical Skills</span></h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-i18n="skill_wp">WordPress (Int - Adv)</span>
+                            <span class="skill-tag" data-i18n="skill_odoo">Odoo (Basic/Admin)</span>
+                            <span class="skill-tag" data-i18n="skill_excel">Microsoft Excel (Int)</span>
+                            <span class="skill-tag" data-i18n="skill_ai">AI Tools (Adv)</span>
+                            <span class="skill-tag" data-i18n="skill_html">HTML & CSS Basics</span>
+                        </div>
+                    </div>
+                    <!-- Soft Skills -->
+                    <div class="skills-card fade-up delay-2">
+                        <h3><i class="fa-solid fa-users"></i> <span data-i18n="soft_skills">Soft Skills</span></h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-i18n="skill_comm">Creative Web Design</span>
+                            <span class="skill-tag" data-i18n="skill_prob">Problem Solving</span>
+                            <span class="skill-tag" data-i18n="skill_time">Time Management</span>
+                            <span class="skill-tag" data-i18n="skill_pressure">Work Under Pressure</span>
+                            <span class="skill-tag" data-i18n="skill_adapt">Fast Learning & Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section bg-secondary">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title" data-i18n="projects_title">Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Projects will be appended here dynamically -->
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="resume section">
+            <div class="container">
+                <div class="resume-grid">
+                    <!-- Experience -->
+                    <div class="resume-col fade-up delay-1">
+                        <div class="section-header">
+                            <h2 class="section-title" data-i18n="exp_title">Experience</h2>
+                            <div class="underline"></div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-icon"><i class="fa-solid fa-pen-nib"></i></span>
+                                <h4 data-i18n="exp1_title">UI/UX & Web Design</h4>
+                                <p data-i18n="exp1_desc">Designing and conceptualizing user interfaces, creating wireframes, and ensuring highly responsive architectures for web applications.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-icon"><i class="fa-brands fa-wordpress"></i></span>
+                                <h4 data-i18n="exp2_title">WordPress Demo Websites</h4>
+                                <p data-i18n="exp2_desc">Created multiple fully functional demo websites to showcase themes, plugins, and custom layouts tailored for various business needs.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-icon"><i class="fa-solid fa-robot"></i></span>
+                                <h4 data-i18n="exp3_title">AI Tools for Content & UX</h4>
+                                <p data-i18n="exp3_desc">Utilized ChatGPT and Canva AI to generate engaging content, prototype designs, and streamline the development workflow for better UX.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="resume-col fade-up delay-2">
+                        <div class="section-header">
+                            <h2 class="section-title" data-i18n="edu_title">Education</h2>
+                            <div class="underline"></div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                                <h4 data-i18n="edu1_title">Bachelor's Degree in Information Technology</h4>
+                                <p class="timeline-date" data-i18n="edu1_date">In Progress</p>
+                                <p data-i18n="edu1_desc">Foundational studies focusing on IT systems, networking, and software applications.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-icon"><i class="fa-solid fa-certificate"></i></span>
+                                <h4 data-i18n="edu2_title">Training Courses</h4>
+                                <ul class="timeline-list">
+                                    <li data-i18n="edu2_li1">WordPress Development</li>
+                                    <li data-i18n="edu2_li2">Modern Web Design Principles</li>
+                                    <li data-i18n="edu2_li3">AI Tools for Productivity</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-secondary">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title" data-i18n="contact_title">Get In Touch</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info fade-up delay-1">
+                        <h3 data-i18n="contact_sub">Let's talk about everything!</h3>
+                        <p data-i18n="contact_p">Don't like forms? Send me an email instead.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:Fatmaana4444@gmail.com" dir="ltr">Fatmaana4444@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/fatma-rabea-1529413b7" target="_blank" data-i18n="contact_linkedin">LinkedIn Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container fade-up delay-2">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group half">
+                                    <input type="text" placeholder="Your Name" required data-i18n-placeholder="form_name">
+                                </div>
+                                <div class="form-group half">
+                                    <input type="email" placeholder="Email Address" required data-i18n-placeholder="form_email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required data-i18n-placeholder="form_subject">
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="5" placeholder="Message" required data-i18n-placeholder="form_msg"></textarea>
+                            </div>
+                            <button type="submit" class="btn primary-btn w-100" data-i18n="btn_send">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p data-i18n="footer_copy">&copy; 2024 Fatma Rabie. All rights reserved.</p>
+            <div class="social-links mt-3">
+                <a href="https://www.linkedin.com/in/fatma-rabea-1529413b7" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:Fatmaana4444@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
